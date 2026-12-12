@@ -12,9 +12,6 @@ SHA-256 `d565a418ffd5896dad906be3995b2d05c967354d4d5ce0f78c154d7ef796c70e`
 A local file path was removed from the metadata of the bundled Horsehead Nebula image. The image pixels and credit are preserved.
 ## Screenshots
 ![3D Model Viewer cover](3d-model-viewer-01-cover.jpg)
-<details>
-<summary>More screenshots</summary>
 ![SketchUp building model with observing location and time settings](3d-model-viewer-02-observation-settings.jpg)
 ![Constellation lines and planet labels viewed beside a building model](3d-model-viewer-03-night-sky.jpg)
 ![Object panel for selecting celestial bodies and reading altitude and azimuth](3d-model-viewer-04-object-information.jpg)
-</details>
